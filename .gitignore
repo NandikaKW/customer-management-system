@@ -1,0 +1,36 @@
+# Database credentials
+mysql_connect.php
+
+# OS files
+.DS_Store
+Thumbs.db
+*.tmp
+
+# IDE files
+.vscode/
+.idea/
+*.sublime-*
+
+# Logs
+*.log
+error_log
+
+# Backup files
+*.bak
+*.old
+*.backup
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+# Session files
+sess_*
+
+# Composer
+vendor/
+composer.lock
+
+# Node modules
+node_modules/
